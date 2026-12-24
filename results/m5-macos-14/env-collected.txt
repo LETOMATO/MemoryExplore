@@ -1,0 +1,10 @@
+timestamp=2026-12-15T14:16:39Z
+Darwin dcfdeMacBook-Air.local 27.2.0 Darwin Kernel Version 27.2.0: Wed Oct 14 23:48:06 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T8142 arm64
+arch=arm64
+cmake=cmake version 4.5.1
+compiler=Apple clang version 21.0.0 (clang-2100.4.1.1)
+machdep.cpu.brand_string: Apple M5
+hw.logicalcpu: 10
+hw.physicalcpu: 10
+hw.cachelinesize: 128
+hw.memsize: 17179869184
